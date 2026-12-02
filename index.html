@@ -1,0 +1,16 @@
+<html>
+<body style="text-align:center;font-family:Arial">
+<h1>Quiz Game</h1>
+<h2 id="q"></h2>
+<button onclick="check(1)">New Delhi</button><br><br>
+<button onclick="check(2)">Mumbai</button><br><br>
+<p id="r"></p>
+<script>
+document.getElementById("q").innerText="India Capital Enti?";
+function check(n){
+if(n==1){document.getElementById("r").innerText="Correct! 🎉"}
+else{document.getElementById("r").innerText="Wrong! Try Again"}
+}
+</script>
+</body>
+</html>
